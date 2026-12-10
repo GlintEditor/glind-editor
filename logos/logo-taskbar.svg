@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="194 194 636 636" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1024"><stop offset="0" stop-color="#202022"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#58585c"/><stop offset="1" stop-color="#2c2c2e"/></linearGradient>
+<radialGradient id="p1" gradientUnits="userSpaceOnUse" cx="660" cy="250" r="430"><stop offset="0" stop-color="#b9ccff"/><stop offset=".35" stop-color="#b9ccff" stop-opacity=".85"/><stop offset="1" stop-color="#b9ccff" stop-opacity="0"/></radialGradient><radialGradient id="p2" gradientUnits="userSpaceOnUse" cx="250" cy="330" r="430"><stop offset="0" stop-color="#fdffe4"/><stop offset=".35" stop-color="#fdffe4" stop-opacity=".85"/><stop offset="1" stop-color="#fdffe4" stop-opacity="0"/></radialGradient><radialGradient id="p3" gradientUnits="userSpaceOnUse" cx="370" cy="800" r="430"><stop offset="0" stop-color="#ffd9f7"/><stop offset=".35" stop-color="#ffd9f7" stop-opacity=".85"/><stop offset="1" stop-color="#ffd9f7" stop-opacity="0"/></radialGradient><radialGradient id="p4" gradientUnits="userSpaceOnUse" cx="800" cy="690" r="430"><stop offset="0" stop-color="#ffd6c4"/><stop offset=".35" stop-color="#ffd6c4" stop-opacity=".85"/><stop offset="1" stop-color="#ffd6c4" stop-opacity="0"/></radialGradient><mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><rect x="202" y="302" width="516" height="500" rx="112" fill="#fff"/></mask><filter id="b3" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><feGaussianBlur stdDeviation="3"/></filter><filter id="b9" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><feGaussianBlur stdDeviation="9"/></filter><filter id="b14" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><feGaussianBlur stdDeviation="14"/></filter><filter id="b34" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><feGaussianBlur stdDeviation="34"/></filter><clipPath id="cf"><rect x="202" y="302" width="516" height="500" rx="112"/></clipPath><clipPath id="cb"><rect x="306" y="222" width="516" height="500" rx="112"/></clipPath>
+<mask id="behind" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><rect width="1024" height="1024" fill="#fff"/><rect x="186" y="286" width="548" height="532" rx="126" fill="#000"/></mask>
+<linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="200" y1="290" x2="720" y2="810"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#fff" stop-opacity=".55"/><stop offset=".75" stop-color="#fff" stop-opacity=".65"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="frost" gradientUnits="userSpaceOnUse" x1="780" y1="222" x2="520" y2="720"><stop offset="0" stop-color="#b9ccff" stop-opacity="1"/><stop offset="1" stop-color="#d9c8ee" stop-opacity=".75"/></linearGradient>
+<linearGradient id="groove" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050506"/><stop offset="1" stop-color="#26262a"/></linearGradient><mask id="glowmask" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><rect width="1024" height="1024" fill="#fff"/><rect x="202" y="302" width="516" height="500" rx="112" fill="#000"/></mask>
+</defs>
+<!-- back pane: frosted glass -->
+<g mask="url(#behind)">
+<rect x="306" y="222" width="516" height="500" rx="112" fill="url(#frost)"/>
+<rect x="306" y="222" width="516" height="500" rx="112" fill="none" stroke="url(#edge)" stroke-width="4"/>
+</g>
+<g mask="url(#m)"><rect width="1024" height="1024" fill="#eef0fb"/><rect width="1024" height="1024" fill="url(#p1)"/><rect width="1024" height="1024" fill="url(#p2)"/><rect width="1024" height="1024" fill="url(#p3)"/><rect width="1024" height="1024" fill="url(#p4)"/></g>
+<!-- crisp glass rim -->
+<g clip-path="url(#cf)"><rect x="202" y="302" width="516" height="500" rx="112" fill="none" stroke="#fff" stroke-width="30" opacity=".6"/></g>
+<rect x="202" y="302" width="516" height="500" rx="112" fill="none" stroke="url(#edge)" stroke-width="5"/>
+<rect x="283" y="411" width="214" height="54" rx="27.0" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="9"/>
+<rect x="283" y="411" width="214" height="54" rx="27.0" fill="url(#groove)"/>
+<rect x="283" y="411" width="214" height="54" rx="27.0" fill="none" stroke="#000" stroke-width="4"/>
+<rect x="343" y="525" width="288" height="54" rx="27.0" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="9"/>
+<rect x="343" y="525" width="288" height="54" rx="27.0" fill="url(#groove)"/>
+<rect x="343" y="525" width="288" height="54" rx="27.0" fill="none" stroke="#000" stroke-width="4"/>
+<rect x="283" y="639" width="162" height="54" rx="27.0" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="9"/>
+<rect x="283" y="639" width="162" height="54" rx="27.0" fill="url(#groove)"/>
+<rect x="283" y="639" width="162" height="54" rx="27.0" fill="none" stroke="#000" stroke-width="4"/>
+<rect x="474" y="624" width="42" height="84" rx="21.0" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="9"/>
+<rect x="474" y="624" width="42" height="84" rx="21.0" fill="url(#groove)"/>
+<rect x="474" y="624" width="42" height="84" rx="21.0" fill="none" stroke="#000" stroke-width="4"/>
+
+</svg>
