@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Missing addon syntax
+    url: https://github.com/GlintEditor/glind-autotab
+    about: Add the syntax of an addon to the completion
+  - name: Security problem
+    url: https://github.com/GlintEditor/glind-editor/security/advisories/new
+    about: Report it privately

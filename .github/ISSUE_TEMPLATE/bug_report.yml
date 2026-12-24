@@ -1,0 +1,53 @@
+name: Bug report
+description: Something doesn't work the way it should
+labels: [bug]
+body:
+  - type: checkboxes
+    attributes:
+      label: Before you start
+      options:
+        - label: I searched the existing issues
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in the settings under Updates
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system
+      placeholder: Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      placeholder: |
+        1. Open a project
+        2. Click on …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Screenshots and recordings help
+    validations:
+      required: true
+  - type: textarea
+    id: script
+    attributes:
+      label: Script or server log
+      description: Remove anything private first
+      render: text
