@@ -4,7 +4,7 @@
 
 # Skript Editor
 
-**Desktop editor for Minecraft scripts written in Skript, with smart completion, Git and a built-in test server.**
+**Desktop editor for Minecraft scripts written in Tauri, with smart completion, Git and a built-in test server.**
 
 [![CI](https://img.shields.io/github/actions/workflow/status/GlintEditor/glind-editor/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0d0d10&logo=githubactions&logoColor=white)](https://github.com/GlintEditor/glind-editor/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/GlintEditor/glind-editor?style=flat-square&label=release&labelColor=0d0d10&color=4c8dff)](https://github.com/GlintEditor/glind-editor/releases/latest) [![Downloads](https://img.shields.io/github/downloads/GlintEditor/glind-editor/total?style=flat-square&label=downloads&labelColor=0d0d10&color=2bb8a9)](https://github.com/GlintEditor/glind-editor/releases) [![Platform](https://img.shields.io/badge/platform-Windows-9271f0?style=flat-square&labelColor=0d0d10)](https://github.com/GlintEditor/glind-editor/releases/latest) [![License](https://img.shields.io/badge/license-GPL--3.0-4cb963?style=flat-square&labelColor=0d0d10)](./LICENSE)
 
